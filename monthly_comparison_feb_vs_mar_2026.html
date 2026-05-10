@@ -1,0 +1,271 @@
+
+<h2 class="sr-only">مقارنة بصرية بين فبراير ومارس 2026 — مؤسسة للأزياء</h2>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.w{direction:rtl;font-family:var(--font-sans);padding:1.5rem 0}
+.title{font-size:20px;font-weight:500;color:var(--color-text-primary);margin-bottom:3px}
+.sub{font-size:13px;color:var(--color-text-secondary);margin-bottom:1.5rem}
+.tabs{display:flex;gap:8px;margin-bottom:1.5rem}
+.tab{padding:7px 18px;border-radius:var(--border-radius-md);border:.5px solid var(--color-border-secondary);font-size:13px;cursor:pointer;background:var(--color-background-primary);color:var(--color-text-secondary);transition:all .15s}
+.tab.feb.active{background:#1D5E8A;color:#fff;border-color:#1D5E8A}
+.tab.mar.active{background:#0F6E56;color:#fff;border-color:#0F6E56}
+.tab.cmp.active{background:var(--color-text-primary);color:var(--color-background-primary);border-color:var(--color-text-primary)}
+.sec{display:none}.sec.active{display:block}
+.lbl{font-size:11px;font-weight:500;color:var(--color-text-secondary);letter-spacing:.05em;text-transform:uppercase;margin:1.5rem 0 .7rem}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:9px;margin-bottom:1rem}
+.kpi{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:12px 14px}
+.kpi-l{font-size:11px;color:var(--color-text-secondary);margin-bottom:5px}
+.kpi-v{font-size:20px;font-weight:500;color:var(--color-text-primary)}
+.kpi-n{font-size:11px;color:var(--color-text-secondary);margin-top:2px}
+.kpi.g .kpi-v{color:#0F6E56}.kpi.r .kpi-v{color:#A32D2D}.kpi.a .kpi-v{color:#BA7517}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:.5rem}
+.card{background:var(--color-background-primary);border:.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:12px 14px}
+.card-t{font-size:12px;font-weight:500;color:var(--color-text-primary);margin-bottom:10px}
+.ch{position:relative;width:100%}
+.h200{height:200px}.h240{height:240px}.h180{height:180px}.h160{height:160px}
+.divider{border:none;border-top:.5px solid var(--color-border-tertiary);margin:1.5rem 0}
+.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--color-text-secondary);margin-bottom:7px}
+.ld{width:10px;height:10px;border-radius:2px;display:inline-block;margin-left:4px;vertical-align:middle}
+.f-row{display:flex;align-items:center;gap:7px;padding:7px 0;border-bottom:.5px solid var(--color-border-tertiary)}
+.f-row:last-child{border-bottom:none}
+.f-l{font-size:11px;color:var(--color-text-secondary);min-width:100px;text-align:right}
+.f-bw{flex:1;background:var(--color-background-secondary);border-radius:3px;height:6px;overflow:hidden}
+.f-b{height:100%;border-radius:3px}
+.f-v{font-size:11px;font-weight:500;color:var(--color-text-primary);min-width:44px;text-align:left}
+.badge{display:inline-block;padding:2px 7px;border-radius:20px;font-size:10px;font-weight:500}
+.bfeb{background:#DDEEFA;color:#1D5E8A}.bmar{background:#D4F0E8;color:#0F6E56}
+.tbl{width:100%;border-collapse:collapse;font-size:12px}
+.tbl th{padding:7px 10px;text-align:right;color:var(--color-text-secondary);font-weight:500;border-bottom:.5px solid var(--color-border-tertiary);font-size:11px}
+.tbl td{padding:7px 10px;border-bottom:.5px solid var(--color-border-tertiary);color:var(--color-text-primary)}
+.tbl tr:nth-child(even) td{background:var(--color-background-secondary)}
+.tbl tr:last-child td{border-bottom:none}
+.up{color:#0F6E56;font-weight:500}.dn{color:#A32D2D;font-weight:500}.neu{color:#BA7517;font-weight:500}
+.insight-g{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:.8rem}
+.ins{background:var(--color-background-primary);border:.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:11px 13px}
+.ins-t{font-size:12px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px}
+.ins-b{font-size:11px;color:var(--color-text-secondary);line-height:1.55}
+</style>
+
+<div class="w">
+  <div class="title">تقرير الحملات الإعلانية — مؤسسة للأزياء</div>
+  <div class="sub">فبراير 2026 (1–28) مقابل مارس 2026 (1–31) | Meta & TikTok</div>
+
+  <div class="tabs">
+    <div class="tab feb active" onclick="sw('feb')">فبراير 2026</div>
+    <div class="tab mar" onclick="sw('mar')">مارس 2026</div>
+    <div class="tab cmp" onclick="sw('cmp')">مقارنة الشهرين</div>
+  </div>
+
+  <!-- ══════════ FEBRUARY ══════════ -->
+  <div class="sec active" id="s-feb">
+    <div class="lbl">ملخص الأداء — فبراير 2026</div>
+    <div class="kgrid">
+      <div class="kpi"><div class="kpi-l">إجمالي الإنفاق</div><div class="kpi-v">1,690</div><div class="kpi-n">ريال</div></div>
+      <div class="kpi g"><div class="kpi-l">قيمة المبيعات</div><div class="kpi-v">22,367</div><div class="kpi-n">ريال</div></div>
+      <div class="kpi g"><div class="kpi-l">ROAS الكلي</div><div class="kpi-v">13.2×</div><div class="kpi-n">ممتاز 🔥</div></div>
+      <div class="kpi"><div class="kpi-l">المشتريات</div><div class="kpi-v">15</div><div class="kpi-n">عملية</div></div>
+      <div class="kpi"><div class="kpi-l">الوصول</div><div class="kpi-v">70,940</div><div class="kpi-n">شخص فريد</div></div>
+      <div class="kpi g"><div class="kpi-l">تكلفة الشراء</div><div class="kpi-v">112.7</div><div class="kpi-n">ريال</div></div>
+    </div>
+
+    <div class="two">
+      <div class="card">
+        <div class="card-t"><span class="badge bfeb">Meta</span> فبراير</div>
+        <div class="ch h200"><canvas id="c-feb-meta" role="img" aria-label="أداء Meta فبراير"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-t"><span class="badge bfeb">TikTok</span> فبراير</div>
+        <div class="ch h200"><canvas id="c-feb-tik" role="img" aria-label="أداء TikTok فبراير"></canvas></div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+    <div class="two">
+      <div class="card">
+        <div class="card-t">مسار الشراء — Meta فبراير</div>
+        <div class="f-row"><div class="f-l">الوصول</div><div class="f-bw"><div class="f-b" style="width:100%;background:#B5D4F4"></div></div><div class="f-v">7,848</div></div>
+        <div class="f-row"><div class="f-l">النقرات</div><div class="f-bw"><div class="f-b" style="width:3.4%;background:#378ADD"></div></div><div class="f-v">267</div></div>
+        <div class="f-row"><div class="f-l">إضافة للسلة</div><div class="f-bw"><div class="f-b" style="width:0.78%;background:#185FA5"></div></div><div class="f-v">61</div></div>
+        <div class="f-row"><div class="f-l">الشراء</div><div class="f-bw"><div class="f-b" style="width:0.076%;background:#0C447C"></div></div><div class="f-v">6</div></div>
+      </div>
+      <div class="card">
+        <div class="card-t">احتفاظ بالمشاهدة — TikTok فبراير</div>
+        <div class="f-row"><div class="f-l">25% الفيديو</div><div class="f-bw"><div class="f-b" style="width:100%;background:#9FE1CB"></div></div><div class="f-v">13,061</div></div>
+        <div class="f-row"><div class="f-l">50% الفيديو</div><div class="f-bw"><div class="f-b" style="width:45%;background:#5DCAA5"></div></div><div class="f-v">—</div></div>
+        <div class="f-row"><div class="f-l">75% الفيديو</div><div class="f-bw"><div class="f-b" style="width:22%;background:#1D9E75"></div></div><div class="f-v">—</div></div>
+        <div class="f-row"><div class="f-l">100% الفيديو</div><div class="f-bw"><div class="f-b" style="width:11.3%;background:#0F6E56"></div></div><div class="f-v">1,474</div></div>
+      </div>
+    </div>
+
+    <div class="lbl">تفصيل الحملات — فبراير</div>
+    <table class="tbl">
+      <thead><tr><th>الحملة</th><th>المنصة</th><th>الإنفاق</th><th>الوصول</th><th>المشتريات</th><th>ROAS</th></tr></thead>
+      <tbody>
+        <tr><td>Con - Feb 2026</td><td><span class="badge bfeb">Meta</span></td><td>685.97</td><td>7,848</td><td>6</td><td class="up">12.1×</td></tr>
+        <tr><td>Con - Feb 2026</td><td><span class="badge bfeb">TikTok</span></td><td>631.59</td><td>51,182</td><td>7</td><td class="up">17.5×</td></tr>
+        <tr><td>Traf - Feb 2026</td><td><span class="badge bfeb">TikTok</span></td><td>360.00</td><td>11,300</td><td>2</td><td class="up">8.47×</td></tr>
+        <tr><td>Traf - Jan 2026</td><td><span class="badge bfeb">TikTok</span></td><td>12.86</td><td>2,219</td><td>0</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ══════════ MARCH ══════════ -->
+  <div class="sec" id="s-mar">
+    <div class="lbl">ملخص الأداء — مارس 2026 (رمضان)</div>
+    <div class="kgrid">
+      <div class="kpi"><div class="kpi-l">إجمالي الإنفاق</div><div class="kpi-v">6,471</div><div class="kpi-n">ريال</div></div>
+      <div class="kpi g"><div class="kpi-l">قيمة المبيعات</div><div class="kpi-v">39,952</div><div class="kpi-n">ريال</div></div>
+      <div class="kpi a"><div class="kpi-l">ROAS الكلي</div><div class="kpi-v">6.17×</div><div class="kpi-n">انخفض عن فبراير</div></div>
+      <div class="kpi"><div class="kpi-l">المشتريات</div><div class="kpi-v">23</div><div class="kpi-n">عملية</div></div>
+      <div class="kpi"><div class="kpi-l">الوصول</div><div class="kpi-v">164,006</div><div class="kpi-n">شخص فريد</div></div>
+      <div class="kpi r"><div class="kpi-l">تكلفة الشراء</div><div class="kpi-v">281.3</div><div class="kpi-n">ريال — ارتفع</div></div>
+    </div>
+
+    <div class="two">
+      <div class="card">
+        <div class="card-t"><span class="badge bmar">Meta</span> مارس</div>
+        <div class="ch h200"><canvas id="c-mar-meta" role="img" aria-label="أداء Meta مارس"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-t"><span class="badge bmar">TikTok</span> مارس</div>
+        <div class="ch h200"><canvas id="c-mar-tik" role="img" aria-label="أداء TikTok مارس"></canvas></div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+    <div class="two">
+      <div class="card">
+        <div class="card-t">مسار الشراء — Meta مارس</div>
+        <div class="f-row"><div class="f-l">الوصول</div><div class="f-bw"><div class="f-b" style="width:100%;background:#B5D4F4"></div></div><div class="f-v">29,011</div></div>
+        <div class="f-row"><div class="f-l">النقرات</div><div class="f-bw"><div class="f-b" style="width:3.9%;background:#378ADD"></div></div><div class="f-v">1,148</div></div>
+        <div class="f-row"><div class="f-l">إضافة للسلة</div><div class="f-bw"><div class="f-b" style="width:0.26%;background:#185FA5"></div></div><div class="f-v">75</div></div>
+        <div class="f-row"><div class="f-l">الشراء</div><div class="f-bw"><div class="f-b" style="width:0.045%;background:#0C447C"></div></div><div class="f-v">13</div></div>
+      </div>
+      <div class="card">
+        <div class="card-t">احتفاظ بالمشاهدة — TikTok مارس</div>
+        <div class="f-row"><div class="f-l">25% الفيديو</div><div class="f-bw"><div class="f-b" style="width:100%;background:#9FE1CB"></div></div><div class="f-v">35,057</div></div>
+        <div class="f-row"><div class="f-l">50% الفيديو</div><div class="f-bw"><div class="f-b" style="width:40%;background:#5DCAA5"></div></div><div class="f-v">—</div></div>
+        <div class="f-row"><div class="f-l">75% الفيديو</div><div class="f-bw"><div class="f-b" style="width:19%;background:#1D9E75"></div></div><div class="f-v">—</div></div>
+        <div class="f-row"><div class="f-l">100% الفيديو</div><div class="f-bw"><div class="f-b" style="width:10%;background:#0F6E56"></div></div><div class="f-v">3,497</div></div>
+      </div>
+    </div>
+
+    <div class="lbl">تفصيل الحملات — مارس</div>
+    <table class="tbl">
+      <thead><tr><th>الحملة</th><th>المنصة</th><th>الإنفاق</th><th>الوصول</th><th>المشتريات</th><th>ROAS</th></tr></thead>
+      <tbody>
+        <tr><td>Con - Feb 2026</td><td><span class="badge bmar">Meta</span></td><td>2,751.57</td><td>29,011</td><td>13</td><td class="up">7.5×</td></tr>
+        <tr><td>Con - Feb 2026</td><td><span class="badge bmar">TikTok</span></td><td>2,650.13</td><td>108,483</td><td>9</td><td class="up">6.66×</td></tr>
+        <tr><td>Traf - Feb 2026</td><td><span class="badge bmar">TikTok</span></td><td>1,050.98</td><td>21,087</td><td>1</td><td class="neu">1.59×</td></tr>
+        <tr><td>Reach - Mar Ramadan</td><td><span class="badge bmar">TikTok</span></td><td>19.28</td><td>10,984</td><td>0</td><td>—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ══════════ COMPARISON ══════════ -->
+  <div class="sec" id="s-cmp">
+    <div class="lbl">مقارنة الشهرين — Month-over-Month</div>
+    <div class="leg">
+      <span><span class="ld" style="background:#1D5E8A"></span>فبراير 2026</span>
+      <span><span class="ld" style="background:#0F6E56"></span>مارس 2026</span>
+    </div>
+    <div class="ch h240"><canvas id="c-mom-spend" role="img" aria-label="مقارنة الإنفاق والمبيعات بين الشهرين">فبراير: إنفاق 1690، مبيعات 22367. مارس: إنفاق 6471، مبيعات 39952.</canvas></div>
+
+    <div class="divider"></div>
+    <div class="two">
+      <div class="card">
+        <div class="card-t">ROAS — فبراير vs مارس</div>
+        <div class="ch h180"><canvas id="c-roas" role="img" aria-label="مقارنة ROAS"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-t">تكلفة الشراء — فبراير vs مارس</div>
+        <div class="ch h180"><canvas id="c-cpp" role="img" aria-label="مقارنة تكلفة الشراء"></canvas></div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+    <div class="lbl">جدول المقارنة الشامل</div>
+    <table class="tbl">
+      <thead><tr><th>المؤشر</th><th>فبراير</th><th>مارس</th><th>التغيّر</th></tr></thead>
+      <tbody>
+        <tr><td>الإنفاق (ريال)</td><td>1,690</td><td>6,471</td><td class="dn">+283%</td></tr>
+        <tr><td>الوصول</td><td>70,940</td><td>164,006</td><td class="up">+131%</td></tr>
+        <tr><td>المشتريات</td><td>15</td><td>23</td><td class="up">+53%</td></tr>
+        <tr><td>قيمة المبيعات (ريال)</td><td>22,367</td><td>39,952</td><td class="up">+79%</td></tr>
+        <tr><td>ROAS الكلي</td><td class="up">13.2×</td><td class="neu">6.17×</td><td class="dn">−53%</td></tr>
+        <tr><td>تكلفة الشراء (ريال)</td><td class="up">112.7</td><td class="dn">281.3</td><td class="dn">+150%</td></tr>
+        <tr><td>Meta CTR</td><td>7.42%</td><td>6.78%</td><td class="dn">−8.6%</td></tr>
+        <tr><td>TikTok CTR</td><td>3.74%</td><td>2.63%</td><td class="dn">−29.7%</td></tr>
+      </tbody>
+    </table>
+
+    <div class="lbl">أبرز الملاحظات</div>
+    <div class="insight-g">
+      <div class="ins">
+        <div class="ins-t"><i class="ti ti-trending-down" style="color:#A32D2D;font-size:16px;vertical-align:-2px" aria-hidden="true"></i> ROAS انخفض في مارس</div>
+        <div class="ins-b">من 13.2× إلى 6.17× — السبب الرئيسي رمضان يرفع تكلفة المنافسة. لا يزال فوق المعيار 4×</div>
+      </div>
+      <div class="ins">
+        <div class="ins-t"><i class="ti ti-shopping-cart" style="color:#0F6E56;font-size:16px;vertical-align:-2px" aria-hidden="true"></i> المشتريات ارتفعت</div>
+        <div class="ins-b">من 15 إلى 23 عملية شراء (+53%) — الزيادة في الإنفاق حققت مبيعات أعلى رغم ROAS أقل</div>
+      </div>
+      <div class="ins">
+        <div class="ins-t"><i class="ti ti-video" style="color:#BA7517;font-size:16px;vertical-align:-2px" aria-hidden="true"></i> TikTok ROAS تراجع حاداً</div>
+        <div class="ins-b">من 14× في فبراير إلى 5.19× في مارس — الكريتيف يحتاج تجديد عاجل</div>
+      </div>
+      <div class="ins">
+        <div class="ins-t"><i class="ti ti-refresh" style="color:#185FA5;font-size:16px;vertical-align:-2px" aria-hidden="true"></i> فرصة Retargeting</div>
+        <div class="ins-b">136 إضافة للسلة في الشهرين — 19 فقط اشتروا. حملة استرداد السلة ضرورية</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+function sw(name){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.getElementById('s-'+name).classList.add('active');
+  const map={feb:0,mar:1,cmp:2};
+  document.querySelectorAll('.tab')[map[name]].classList.add('active');
+}
+
+const opt=(title)=>({responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},title:{display:false}},scales:{x:{grid:{display:false},ticks:{font:{size:11},color:'#888'}},y:{grid:{color:'rgba(0,0,0,0.04)'},ticks:{font:{size:10},color:'#888'}}}});
+
+// Feb Meta — bar: spend vs sales
+new Chart(document.getElementById('c-feb-meta'),{type:'bar',data:{labels:['الإنفاق','قيمة المبيعات'],datasets:[{data:[685.97,8268],backgroundColor:['#B5D4F4','#9FE1CB'],borderRadius:4}]},options:{...opt(),plugins:{legend:{display:false}}}});
+
+// Feb TikTok — bar per campaign
+new Chart(document.getElementById('c-feb-tik'),{type:'bar',data:{labels:['Con Feb','Traf Feb','Traf Jan'],datasets:[{label:'ROAS',data:[17.5,8.47,0],backgroundColor:['#1D9E75','#5DCAA5','#D3D1C7'],borderRadius:4}]},options:{...opt(),scales:{x:{grid:{display:false},ticks:{font:{size:10},color:'#888'}},y:{grid:{color:'rgba(0,0,0,0.04)'},ticks:{font:{size:10},color:'#888',callback:v=>v+'×'}}}}});
+
+// Mar Meta — bar
+new Chart(document.getElementById('c-mar-meta'),{type:'bar',data:{labels:['الإنفاق','قيمة المبيعات'],datasets:[{data:[2751.57,20638],backgroundColor:['#B5D4F4','#9FE1CB'],borderRadius:4}]},options:{...opt(),plugins:{legend:{display:false}}}});
+
+// Mar TikTok — ROAS per campaign
+new Chart(document.getElementById('c-mar-tik'),{type:'bar',data:{labels:['Con Feb','Traf Feb','Reach Mar'],datasets:[{data:[6.66,1.59,0],backgroundColor:['#1D9E75','#EF9F27','#D3D1C7'],borderRadius:4}]},options:{...opt(),scales:{x:{grid:{display:false},ticks:{font:{size:10},color:'#888'}},y:{grid:{color:'rgba(0,0,0,0.04)'},ticks:{font:{size:10},color:'#888',callback:v=>v+'×'}}}}});
+
+// MoM spend + sales
+new Chart(document.getElementById('c-mom-spend'),{type:'bar',data:{
+  labels:['الإنفاق (ريال)','المشتريات ×100','قيمة المبيعات ÷10'],
+  datasets:[
+    {label:'فبراير',data:[1690,1500,2237],backgroundColor:'#1D5E8A',borderRadius:4},
+    {label:'مارس',data:[6471,2300,3995],backgroundColor:'#0F6E56',borderRadius:4}
+  ]},options:{...opt(),plugins:{legend:{display:true,position:'top',labels:{font:{size:11},color:'#888',boxWidth:10}}}}});
+
+// ROAS comparison
+new Chart(document.getElementById('c-roas'),{type:'bar',data:{
+  labels:['Meta','TikTok','الكلي'],
+  datasets:[
+    {label:'فبراير',data:[12.05,14.04,13.2],backgroundColor:'#1D5E8A',borderRadius:3},
+    {label:'مارس',data:[7.5,5.19,6.17],backgroundColor:'#0F6E56',borderRadius:3}
+  ]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:true,position:'top',labels:{font:{size:10},color:'#888',boxWidth:8}}},scales:{x:{grid:{display:false},ticks:{font:{size:10},color:'#888'}},y:{grid:{color:'rgba(0,0,0,0.04)'},ticks:{font:{size:10},color:'#888',callback:v=>v+'×'}}}}});
+
+// CPP comparison
+new Chart(document.getElementById('c-cpp'),{type:'bar',data:{
+  labels:['Meta','TikTok','الكلي'],
+  datasets:[
+    {label:'فبراير',data:[114.3,111.6,112.7],backgroundColor:'#1D5E8A',borderRadius:3},
+    {label:'مارس',data:[211.7,372.0,281.3],backgroundColor:'#0F6E56',borderRadius:3}
+  ]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:true,position:'top',labels:{font:{size:10},color:'#888',boxWidth:8}}},scales:{x:{grid:{display:false},ticks:{font:{size:10},color:'#888'}},y:{grid:{color:'rgba(0,0,0,0.04)'},ticks:{font:{size:10},color:'#888',callback:v=>v+' ر'}}}}});
+</script>
